@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1765135640 source:d:\myprojects\c++\lista dwukierunkowa\lista.c
+	<stdio.h>
+	<stdlib.h>
+	<conio.h>
+	<windows.h>
+	<locale.h>
+	"list.h"
+
+1765135640 d:\myprojects\c++\lista dwukierunkowa\list.h
+
